@@ -1,0 +1,13 @@
+Aura
+An Android app that lets AI agents use your phone, with memory across chats.
+
+Aura is based on Buddy by Hamdi Ghorbel (https://github.com/ghorbelhamdi/buddy-android), version 2.9.0, released under the Apache License, Version 2.0. Buddy's name is not used to promote Aura, and Aura is not made or endorsed by Buddy's author.
+
+Aura's changes to that work: the app's name, application ID, icon and accent colour; memory across chats, with search in earlier chats and skills that agents save; archiving and restoring skills that go unused; the bubble's emotions; fixes to how memory is stored; tests for these; and the documentation. CHANGELOG.md lists them, and the git history shows each one. Code identifiers and file paths still named "buddy" (the Java package, the helper script, folders inside the app's Linux) are kept from the original work.
+
+Aura is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components bundled with Aura keep their own licences:
+  - proot (GPL-2.0), talloc (LGPL-3.0) and libandroid-shmem (BSD-3-Clause): see third_party/README.md for their licences and source.
+  - Geist fonts: SIL Open Font License 1.1.
+  - Material Symbols icons: Apache License 2.0.

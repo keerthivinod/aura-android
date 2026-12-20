@@ -10,4 +10,4 @@ Aura installs as `app.aura.assistant`. Each release is signed with the same key,
 
 ## Based on Buddy
 
-Aura is a modified version of [Buddy](https://github.com/ghorbelhamdi/buddy-android) by Hamdi Ghorbel and contributors, used under the Apache License 2.0 (see [LICENSE](LICENSE)). It is not made or endorsed by the Buddy project. What Aura changed is listed in each release's notes.
+Aura is a modified version of [Buddy](https://github.com/ghorbelhamdi/buddy-android) by Hamdi Ghorbel and contributors, used under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). It is not made or endorsed by the Buddy project. What Aura changed is listed in each release's notes.
