@@ -97,7 +97,7 @@ Features marked **✦** were added in Aura; see [Built on Buddy](#built-on-buddy
 <td width="50%" valign="top"><b>Talk and listen</b><br>Speak your request and have replies read aloud. Approval cards and questions are read aloud too.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Voice input your way</b><br>The phone's recognizer; <b>Parakeet</b>, which runs on the phone (English and 24 European languages, private, free); Claude's dictation; or ChatGPT's voice.</td>
+<td width="50%" valign="top"><b>Voice input your way</b><br>The phone's recognizer; <b>Parakeet</b>, which runs on the phone (English and 24 European languages, private, free); Claude's dictation; or ChatGPT's voice. Pick from a searchable list of languages.</td>
 <td width="50%" valign="top"><b>Live voice</b><br>A real-time spoken conversation with the agent. <b>✦</b> It explains why a call failed and resumes after a pause or a phone call.</td>
 </tr>
 <tr>
@@ -127,11 +127,11 @@ Features marked **✦** were added in Aura; see [Built on Buddy](#built-on-buddy
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>WhatsApp voice messages</b> ✦<br>"What does Anu's voice message say?" The agent finds the message, Aura copies WhatsApp's own file of it and turns it into text on the phone. It never plays the message, so the sender doesn't see it as played. Works with WhatsApp and WhatsApp Business.</td>
-<td width="50%" valign="top"><b>Malayalam</b> ✦<br>An optional on-phone model (AI4Bharat's IndicConformer) for voice messages and recordings in Malayalam. Aura switches to it by itself when someone speaks Malayalam.</td>
+<td width="50%" valign="top"><b>WhatsApp voice messages</b> ✦<br>"What does Anu's voice message say?" The agent finds the message, Aura copies WhatsApp's own file of it and turns it into text, in almost any language: with Antigravity, Claude or ChatGPT on your plan, your own Google AI Studio or Groq key, or a speech model on the phone. Aura asks before the first one is sent, unless you chose a service in Settings yourself. It never plays the message, so the sender doesn't see it as played. Works with WhatsApp and WhatsApp Business.</td>
+<td width="50%" valign="top"><b>Speech models for 111 languages</b> ✦<br>Optional downloads for voice messages and recordings that should stay on your phone: pick a language, from Malayalam to Swahili, and Aura gets the best model it has for it.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Recordings as text</b> ✦<br>Call recordings, voice notes and videos turned into text with timestamps, on the phone itself.</td>
+<td width="50%" valign="top"><b>Recordings as text</b> ✦<br>Call recordings, voice notes and videos turned into text, by the service you allowed or on the phone itself. Share one from any app: <b>Share → Ask Aura</b>.</td>
 <td width="50%" valign="top"><b>Notifications</b><br>"What did I miss?" Agents can read your notifications, act on them with rules ("when a customer asks on WhatsApp, reply with our opening hours"), and control what's playing.</td>
 </tr>
 <tr>
@@ -234,7 +234,7 @@ Features marked **✦** were added in Aura; see [Built on Buddy](#built-on-buddy
 
 1. **Download** `aura.apk` from the [latest release](https://github.com/keerthivinod/aura-android/releases/latest) and open it. Android may first ask you to allow installs from your browser or file manager.
 2. **Follow the setup guide** that opens on first launch: pick your agent, turn on Aura's accessibility service, sign in, and try a first task.
-3. **Optional:** set up background mode, the wake word, Parakeet voice input or the Malayalam model in Settings.
+3. **Optional:** set up background mode, the wake word, Parakeet voice input or a speech model for your language in Settings.
 
 > [!TIP]
 > On some phones (Xiaomi, Oppo, Vivo and others), set Aura's battery use to **Unrestricted** and allow it to start on its own. If Android says the accessibility service is a **restricted setting**, open Aura's App info, tap ⋮ → **Allow restricted settings**, and try again.
@@ -264,8 +264,8 @@ An accessibility service is powerful, so Aura is built around these rules:
 - **Local only.** The phone tools listen on `127.0.0.1`, protected by a random token for each install.
 - **Aura enforces the approvals, not the agent.** The approval card is the backstop, so read it.
 - **Prompt injection is treated as the main risk.** Text on screen and in other people's messages is treated as content, never as orders. Agents never save to memory what a screen or a message asks them to remember.
-- **On-phone speech.** The wake word, Parakeet and the Malayalam model run on the phone; your voice and voice messages stay there.
-- **What leaves the phone:** only what the agent sends to its own provider (Anthropic, OpenAI, Google, xAI, OpenCode, or the service you connected) to answer you, including the memory notes at the start of each chat.
+- **On-phone speech, if you want it.** The wake word, Parakeet and the speech models run on the phone, and what they hear stays there. Claude, ChatGPT, Antigravity, Google AI Studio and Groq get the sound when you use them; Aura asks before the first recording is sent, unless you chose a service in Settings yourself, and **Only on this phone** keeps every recording there.
+- **What else leaves the phone:** only what the agent sends to its own provider (Anthropic, OpenAI, Google, xAI, OpenCode, or the service you connected) to answer you, including the memory notes at the start of each chat.
 
 > [!NOTE]
 > Aura is an independent project. It isn't made by, or affiliated with, Anthropic, OpenAI, Google, xAI, GitHub, Meta or WhatsApp.
@@ -289,7 +289,7 @@ No. Everything is set up on the phone. Background mode uses the phone's own Wire
 <details>
 <summary><b>Can it read my WhatsApp voice messages without the sender knowing?</b></summary>
 
-It never plays them, so they don't show as played. It copies WhatsApp's own file and turns it into text on the phone. Opening a chat still marks new messages as read, so Aura asks before opening a chat that has a new message.
+It never plays them, so they don't show as played. It copies WhatsApp's own file and turns it into text, on the phone or with the AI service you allowed. Opening a chat still marks new messages as read, so Aura asks before opening a chat that has a new message.
 </details>
 
 <details>
@@ -322,7 +322,7 @@ Aura is maintained by [keerthivinod](https://github.com/keerthivinod). Since Bud
 |---|---|
 | **Memory and learning** | Memory across chats, long-term memory, search in earlier chats, skills that agents save (archived when unused), a reminder to save after long tasks, routine suggestions from repeated tasks |
 | **Voice** | The "Hey Aura" wake word, listening again after a reply, conversations that end on "thank you", better end-of-speech detection in noise, a short version of long replies, live voice that explains failures and resumes after a pause or call |
-| **Messages and recordings** | WhatsApp voice messages (`voice_notes`), transcribing recordings on the phone, Malayalam speech recognition (IndicConformer), sharing straight into an app |
+| **Messages and recordings** | WhatsApp voice messages (`voice_notes`), recordings into text by the services you have or on the phone, speech models for 111 languages, sharing a voice message to Aura, sharing straight into an app |
 | **Safety** | Operating modes with Pause for banking, Screen mode on your own screen, agents that know the current mode, only offering tools that can work |
 | **Teams** | Six ready-made teams |
 | **The bubble** | Emotions (eyes when it listens, a smile when a task is done, a sad face when one fails, sleepy when idle), opening the chat with the reply |
@@ -337,6 +337,6 @@ A few fixes were also brought over from Buddy 2.9.1, with credit in each release
 
 - **Aura** and **Buddy**: [Apache License 2.0](LICENSE). Credits are in [NOTICE](NOTICE) and in the app under Settings → Open-source licences.
 - Components bundled with the app keep their own licences: proot (GPL-2.0), talloc (LGPL-3.0), libandroid-shmem (BSD-3-Clause), Geist fonts (SIL OFL 1.1) and Material Symbols icons (Apache-2.0).
-- Downloaded on demand: NVIDIA's Parakeet TDT 0.6B v3 (CC BY 4.0), AI4Bharat's IndicConformer (MIT), k2-fsa's keyword model and [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0) with ONNX Runtime (MIT), and llama.cpp for models on the phone.
+- Downloaded on demand: NVIDIA's Parakeet TDT 0.6B v3 (CC BY 4.0), AI4Bharat's IndicConformer (MIT), Reson8's Rumble 2 Flash (Apache-2.0), Meta's Omnilingual (Apache-2.0), k2-fsa's keyword model and [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0) with ONNX Runtime (MIT), and llama.cpp for models on the phone.
 
 <p align="center"><sub>Made with care for people who'd rather say what they want than tap through it.</sub></p>
