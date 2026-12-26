@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/keerthivinod/aura-android/releases/latest"><b>Download</b></a> ·
+  <a href="#screenshots">Screenshots</a> ·
   <a href="#features">Features</a> ·
   <a href="#get-started">Get started</a> ·
   <a href="#how-it-works">How it works</a> ·
@@ -41,6 +42,25 @@ The agents run inside the app, on the plans you already have:
 You can also add API keys (OpenRouter, DeepSeek and others), connect a model running on your own computer, or run a model on the phone itself, offline.
 
 No computer, no adb, no root, no API key required.
+
+---
+
+## Screenshots
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/chat-working.webp" alt="Works on a hidden screen while you keep using your phone" width="200"><br><sub>Works on a hidden screen while you keep using your phone</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/chat-done.webp" alt="The answer, right in the chat" width="200"><br><sub>The answer, right in the chat</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/teams.webp" alt="Ready-made teams of agents" width="200"><br><sub>Ready-made teams of agents</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/models.webp" alt="Pick the model for each chat" width="200"><br><sub>Pick the model for each chat</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/voice.webp" alt="Private voice input on the phone" width="200"><br><sub>Private voice input on the phone</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/wake-word-malayalam.webp" alt="“Hey Aura” and Malayalam, on the phone" width="200"><br><sub>“Hey Aura” and Malayalam, on the phone</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/settings.webp" alt="Everything in one place" width="200"><br><sub>Everything in one place</sub></td>
+<td width="25%"></td>
+</tr>
+</table>
 
 ---
 
