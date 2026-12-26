@@ -3,7 +3,7 @@ An Android app that lets AI agents use your phone, with memory across chats.
 
 Aura is based on Buddy by Hamdi Ghorbel (https://github.com/ghorbelhamdi/buddy-android), version 2.9.0, released under the Apache License, Version 2.0. Buddy's name is not used to promote Aura, and Aura is not made or endorsed by Buddy's author.
 
-Aura's changes to that work: the app's name, application ID, icon and accent colour; memory across chats, with search in earlier chats; skills that agents save, archived when unused; a reminder to save after long tasks; the bubble's emotions; the wake word ("Hey Aura", with sherpa-onnx's keyword spotter, downloaded on demand); listening again after a spoken reply; replies kept beside the bubble; live voice that says why a call failed and resumes after a pause; Remote Control, SSH and the Codex session running once each; more checks in Check Aura; phone commands that may read about Aura; updates from Aura's own releases; smaller fixes; tests for these; and the documentation. CHANGELOG.md lists them, and the git history shows each one. Code identifiers and file paths still named "buddy" (the Java package, the helper script, folders inside the app's Linux) are kept from the original work.
+Aura's changes to that work: the app's name, application ID, icon and accent colour; memory across chats, with search in earlier chats; skills that agents save, archived when unused; a reminder to save after long tasks; the bubble's emotions; the wake word ("Hey Aura", with sherpa-onnx's keyword spotter, downloaded on demand); listening again after a spoken reply; replies kept beside the bubble; live voice that says why a call failed and resumes after a pause; Remote Control, SSH and the Codex session running once each; more checks in Check Aura; phone commands that may read about Aura; Screen mode on your own screen; skills about Operating modes and WhatsApp voice messages; voice messages copied from WhatsApp and turned into text, in Malayalam too; updates from Aura's own releases; smaller fixes; tests for these; and the documentation. CHANGELOG.md lists them, and the git history shows each one. Code identifiers and file paths still named "buddy" (the Java package, the helper script, folders inside the app's Linux) are kept from the original work.
 
 Aura is licensed under the Apache License, Version 2.0 (see LICENSE).
 
@@ -11,3 +11,5 @@ Third-party components bundled with Aura keep their own licences:
   - proot (GPL-2.0), talloc (LGPL-3.0) and libandroid-shmem (BSD-3-Clause): see third_party/README.md for their licences and source.
   - Geist fonts: SIL Open Font License 1.1.
   - Material Symbols icons: Apache License 2.0.
+
+Downloaded on demand, not bundled: speech models (NVIDIA's Parakeet TDT 0.6B v3, CC BY 4.0; AI4Bharat's IndicConformer for Malayalam, MIT, in sherpa-onnx's format), the wake word's keyword model (k2-fsa, Apache-2.0) and sherpa-onnx (Apache-2.0) with ONNX Runtime (MIT).
