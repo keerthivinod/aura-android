@@ -56,9 +56,9 @@ No computer, no adb, no root, no API key required.
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><img src=".github/assets/screens/voice.webp" alt="Private voice input on the phone" width="200"><br><sub>Private voice input on the phone</sub></td>
-<td align="center" valign="top" width="25%"><img src=".github/assets/screens/wake-word-malayalam.webp" alt="“Hey Aura” and Malayalam, on the phone" width="200"><br><sub>“Hey Aura” and Malayalam, on the phone</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/recordings.webp" alt="“Hey Aura”, and voice messages into text" width="200"><br><sub>“Hey Aura”, and voice messages into text</sub></td>
+<td align="center" valign="top" width="25%"><img src=".github/assets/screens/speech-languages.webp" alt="Speech models for 111 languages" width="200"><br><sub>Speech models for 111 languages</sub></td>
 <td align="center" valign="top" width="25%"><img src=".github/assets/screens/settings.webp" alt="Everything in one place" width="200"><br><sub>Everything in one place</sub></td>
-<td width="25%"></td>
 </tr>
 </table>
 
