@@ -178,7 +178,7 @@ Features marked **✦** were added in Aura; see [Built on Buddy](#built-on-buddy
 <td width="50%" valign="top"><b>Run on a computer</b><br>Agents can run commands on your computer over SSH, each one approved first.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Phone tools anywhere</b><br>Aura's phone tools as a local MCP server for your own Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi sessions, plus Remote Control in the Claude app and SSH from Termux.</td>
+<td width="50%" valign="top"><b>Phone tools anywhere</b><br>Aura's phone tools as a local MCP server for your own Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi sessions, plus Remote Control in the Claude app and SSH from Termux. <b>✦</b> The bubble says which program is using your phone and what for.</td>
 <td width="50%" valign="top"><b>Your own MCP servers</b><br>Connect them, and every agent gets their tools alongside the phone's.</td>
 </tr>
 </table>
@@ -323,7 +323,7 @@ Aura is maintained by [keerthivinod](https://github.com/keerthivinod). Since Bud
 | **Memory and learning** | Memory across chats, long-term memory, search in earlier chats, skills that agents save (archived when unused), a reminder to save after long tasks, routine suggestions from repeated tasks |
 | **Voice** | The "Hey Aura" wake word, listening again after a reply, conversations that end on "thank you", better end-of-speech detection in noise, a short version of long replies, live voice that explains failures and resumes after a pause or call |
 | **Messages and recordings** | WhatsApp voice messages (`voice_notes`), recordings into text by the services you have or on the phone, speech models for 111 languages, sharing a voice message to Aura, sharing straight into an app |
-| **Safety** | Operating modes with Pause for banking, Screen mode on your own screen, agents that know the current mode, only offering tools that can work |
+| **Safety** | Operating modes with Pause for banking, Screen mode on your own screen, agents that know the current mode, only offering tools that can work, labels that say who is using Aura and why it paused |
 | **Teams** | Six ready-made teams |
 | **The bubble** | Emotions (eyes when it listens, a smile when a task is done, a sad face when one fails, sleepy when idle), opening the chat with the reply |
 | **On-phone models** | Memory fit and heat protection |
