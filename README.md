@@ -93,7 +93,7 @@ Features marked **✦** were added in Aura; see [Built on Buddy](#built-on-buddy
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>"Hey Aura"</b> ✦<br>A wake word that runs entirely on the phone. Nothing is turned into text, and nothing leaves the phone until it hears the phrase. Say your request in the same breath.</td>
+<td width="50%" valign="top"><b>"Hey Aura"</b> ✦<br>A wake word that runs entirely on the phone. Nothing is turned into text, and nothing leaves the phone until it hears the phrase. Say your request in the same breath. If Aura's service is off, a notification tells you, and a tap helps you turn it back on.</td>
 <td width="50%" valign="top"><b>Talk and listen</b><br>Speak your request and have replies read aloud. Approval cards and questions are read aloud too.</td>
 </tr>
 <tr>
